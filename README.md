@@ -46,6 +46,6 @@ RTSS 中文本地化包和皮肤已测试兼容以下版本的 RTSS：
 ## 汉化界面截图
 ![主页汉化](screenshot/home.png)
 ![热键汉化](screenshot/hotkey.png)
-![设置汉化](screenshot/setting.png)
+![设置汉化](screenshot/settings.png)
 ![覆盖层汉化](screenshot/overlay.png)
 ![帮助汉化](screenshot/help.png)
